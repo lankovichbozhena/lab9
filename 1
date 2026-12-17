@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+// Подключение русского языка в консоли
+setlocale(LC_ALL, "Russian");
+
+// ==========================================
+// Задание 1. Проверить, равен ли символ R или T
+// ==========================================
+cout << "--- Задание 1 ---" << endl;
+char symbol;
+cout << "Введите символ: ";
+cin >> symbol;
+
+if (symbol == 'R' || symbol == 'T') {
+    cout << "Да, символ равен R или T." << endl;
+} else {
+    cout << "Нет, символ не равен ни R, ни T." << endl;
+}
+cout << endl;
+
+// Очистка потока ввода перед использованием getline (чтобы не считывался Enter)
+cin.ignore(10000, '\n');
