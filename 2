@@ -1,0 +1,14 @@
+// ========================================== Задание 2. 
+cout << "--- Задание 2 ---" << endl;
+string text;
+cout << "Введите строку для подсчета букв 't': ";
+getline(cin, text);
+
+int count_t = 0;
+for (int i = 0; i < text.length(); i++) {
+    if (text[i] == 't') {
+        count_t++;
+    }
+}
+cout << "Количество букв 't': " << count_t << endl;
+cout << endl;
